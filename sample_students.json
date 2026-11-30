@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "students": [
+    {
+      "roll": "S001",
+      "name": "Demo Student 01",
+      "department": "CS",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 52.0,
+        "Python": 35.0,
+        "Statistics": 32.0
+      },
+      "attendance": {
+        "present": 29,
+        "total": 40
+      },
+      "registration": "DEMO-2026-001",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student01@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S002",
+      "name": "Demo Student 02",
+      "department": "IT",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 47.0,
+        "Python": 46.0,
+        "Statistics": 46.0
+      },
+      "attendance": {
+        "present": 30,
+        "total": 40
+      },
+      "registration": "DEMO-2026-002",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student02@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S003",
+      "name": "Demo Student 03",
+      "department": "DS",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 50.0,
+        "Python": 49.0,
+        "Statistics": 63.0
+      },
+      "attendance": {
+        "present": 31,
+        "total": 40
+      },
+      "registration": "DEMO-2026-003",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student03@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S004",
+      "name": "Demo Student 04",
+      "department": "CS",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 55.0,
+        "Python": 71.0,
+        "Statistics": 66.0
+      },
+      "attendance": {
+        "present": 32,
+        "total": 40
+      },
+      "registration": "DEMO-2026-004",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student04@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S005",
+      "name": "Demo Student 05",
+      "department": "IT",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 61.0,
+        "Python": 60.0,
+        "Statistics": 62.0
+      },
+      "attendance": {
+        "present": 33,
+        "total": 40
+      },
+      "registration": "DEMO-2026-005",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student05@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "postgraduate"
+    },
+    {
+      "roll": "S006",
+      "name": "Demo Student 06",
+      "department": "DS",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 73.0,
+        "Python": 74.0,
+        "Statistics": 83.0
+      },
+      "attendance": {
+        "present": 34,
+        "total": 40
+      },
+      "registration": "DEMO-2026-006",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student06@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S007",
+      "name": "Demo Student 07",
+      "department": "CS",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 93.0,
+        "Python": 74.0,
+        "Statistics": 91.0
+      },
+      "attendance": {
+        "present": 35,
+        "total": 40
+      },
+      "registration": "DEMO-2026-007",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student07@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S008",
+      "name": "Demo Student 08",
+      "department": "IT",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 87.0,
+        "Python": 100.0,
+        "Statistics": 98.0
+      },
+      "attendance": {
+        "present": 36,
+        "total": 40
+      },
+      "registration": "DEMO-2026-008",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student08@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S009",
+      "name": "Demo Student 09",
+      "department": "DS",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 40.0,
+        "Python": 34.0,
+        "Statistics": 41.0
+      },
+      "attendance": {
+        "present": 37,
+        "total": 40
+      },
+      "registration": "DEMO-2026-009",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student09@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S010",
+      "name": "Demo Student 10",
+      "department": "CS",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 52.0,
+        "Python": 42.0,
+        "Statistics": 34.0
+      },
+      "attendance": {
+        "present": 38,
+        "total": 40
+      },
+      "registration": "DEMO-2026-010",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student10@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "postgraduate"
+    },
+    {
+      "roll": "S011",
+      "name": "Demo Student 11",
+      "department": "IT",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 46.0,
+        "Python": 54.0,
+        "Statistics": 51.0
+      },
+      "attendance": {
+        "present": 39,
+        "total": 40
+      },
+      "registration": "DEMO-2026-011",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student11@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S012",
+      "name": "Demo Student 12",
+      "department": "DS",
+      "semester": 1,
+      "marks": {
+        "Mathematics": 56.0,
+        "Python": 52.0,
+        "Statistics": 54.0
+      },
+      "attendance": {
+        "present": 40,
+        "total": 40
+      },
+      "registration": "DEMO-2026-012",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student12@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S013",
+      "name": "Demo Student 13",
+      "department": "CS",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 65.0,
+        "Python": 58.0,
+        "Statistics": 57.0
+      },
+      "attendance": {
+        "present": 28,
+        "total": 40
+      },
+      "registration": "DEMO-2026-013",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student13@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S014",
+      "name": "Demo Student 14",
+      "department": "IT",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 74.0,
+        "Python": 65.0,
+        "Statistics": 73.0
+      },
+      "attendance": {
+        "present": 29,
+        "total": 40
+      },
+      "registration": "DEMO-2026-014",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student14@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S015",
+      "name": "Demo Student 15",
+      "department": "DS",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 80.0,
+        "Python": 88.0,
+        "Statistics": 77.0
+      },
+      "attendance": {
+        "present": 30,
+        "total": 40
+      },
+      "registration": "DEMO-2026-015",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student15@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "postgraduate"
+    },
+    {
+      "roll": "S016",
+      "name": "Demo Student 16",
+      "department": "CS",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 77.0,
+        "Python": 90.0,
+        "Statistics": 93.0
+      },
+      "attendance": {
+        "present": 31,
+        "total": 40
+      },
+      "registration": "DEMO-2026-016",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student16@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S017",
+      "name": "Demo Student 17",
+      "department": "IT",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 86.0,
+        "Python": 95.0,
+        "Statistics": 85.0
+      },
+      "attendance": {
+        "present": 32,
+        "total": 40
+      },
+      "registration": "DEMO-2026-017",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student17@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S018",
+      "name": "Demo Student 18",
+      "department": "DS",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 46.0,
+        "Python": 38.0,
+        "Statistics": 49.0
+      },
+      "attendance": {
+        "present": 33,
+        "total": 40
+      },
+      "registration": "DEMO-2026-018",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student18@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S019",
+      "name": "Demo Student 19",
+      "department": "CS",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 55.0,
+        "Python": 47.0,
+        "Statistics": 54.0
+      },
+      "attendance": {
+        "present": 34,
+        "total": 40
+      },
+      "registration": "DEMO-2026-019",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student19@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S020",
+      "name": "Demo Student 20",
+      "department": "IT",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 49.0,
+        "Python": 45.0,
+        "Statistics": 44.0
+      },
+      "attendance": {
+        "present": 35,
+        "total": 40
+      },
+      "registration": "DEMO-2026-020",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student20@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "postgraduate"
+    },
+    {
+      "roll": "S021",
+      "name": "Demo Student 21",
+      "department": "DS",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 57.0,
+        "Python": 59.0,
+        "Statistics": 52.0
+      },
+      "attendance": {
+        "present": 36,
+        "total": 40
+      },
+      "registration": "DEMO-2026-021",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student21@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S022",
+      "name": "Demo Student 22",
+      "department": "CS",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 64.0,
+        "Python": 60.0,
+        "Statistics": 69.0
+      },
+      "attendance": {
+        "present": 37,
+        "total": 40
+      },
+      "registration": "DEMO-2026-022",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student22@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S023",
+      "name": "Demo Student 23",
+      "department": "IT",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 72.0,
+        "Python": 78.0,
+        "Statistics": 84.0
+      },
+      "attendance": {
+        "present": 38,
+        "total": 40
+      },
+      "registration": "DEMO-2026-023",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student23@example.test",
+      "clubs": [
+        "Science"
+      ],
+      "level": "undergraduate"
+    },
+    {
+      "roll": "S024",
+      "name": "Demo Student 24",
+      "department": "DS",
+      "semester": 2,
+      "marks": {
+        "Mathematics": 82.0,
+        "Python": 76.0,
+        "Statistics": 82.0
+      },
+      "attendance": {
+        "present": 0,
+        "total": 0
+      },
+      "registration": "DEMO-2026-024",
+      "dob": "2005-06-01",
+      "address": "Synthetic campus address",
+      "email": "student24@example.test",
+      "clubs": [
+        "Coding",
+        "Music"
+      ],
+      "level": "undergraduate"
+    }
+  ]
+}

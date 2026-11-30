@@ -1,0 +1,21 @@
+test_corrupt_startup_does_not_overwrite (test_cli.CliTests.test_corrupt_startup_does_not_overwrite) ... ok
+test_demo_runs (test_cli.CliTests.test_demo_runs) ... ok
+test_invalid_then_exit (test_cli.CliTests.test_invalid_then_exit) ... ok
+test_full_add_save_reload_update_delete_session (test_cli.PersistenceIntegrationTests.test_full_add_save_reload_update_delete_session) ... ok
+test_crud_and_no_reference_leak (test_records_storage.RecordTests.test_crud_and_no_reference_leak) ... ok
+test_duplicate_invalid_and_transactional_update (test_records_storage.RecordTests.test_duplicate_invalid_and_transactional_update) ... ok
+test_reports_and_missing (test_records_storage.RecordTests.test_reports_and_missing) ... ok
+test_audit_appends (test_records_storage.StorageTests.test_audit_appends) ... ok
+test_csv_preserves_subjects_and_neutralizes_formula (test_records_storage.StorageTests.test_csv_preserves_subjects_and_neutralizes_formula) ... ok
+test_failed_replace_preserves_snapshot (test_records_storage.StorageTests.test_failed_replace_preserves_snapshot) ... ok
+test_missing_corrupt_and_duplicate_file (test_records_storage.StorageTests.test_missing_corrupt_and_duplicate_file) ... ok
+test_roundtrip_and_update (test_records_storage.StorageTests.test_roundtrip_and_update) ... ok
+test_attendance_boundaries (test_validation.ValidationTests.test_attendance_boundaries) ... ok
+test_average (test_validation.ValidationTests.test_average) ... ok
+test_grade_boundaries (test_validation.ValidationTests.test_grade_boundaries) ... ok
+test_invalid_marks (test_validation.ValidationTests.test_invalid_marks) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.007s
+
+OK

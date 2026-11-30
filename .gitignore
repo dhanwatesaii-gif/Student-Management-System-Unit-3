@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+data/students.json
+data/audit.jsonl
+reports/generated/

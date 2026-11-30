@@ -1,0 +1,29 @@
+CLASS SUMMARY
+Students: 24
+Class average (equal weight per student): 63.18
+Highest: 95.00; lowest: 38.33
+Topper roll numbers: S008
+S008 | Demo Student 08 | 95.00 | A+
+S017 | Demo Student 17 | 88.67 | A
+S016 | Demo Student 16 | 86.67 | A
+S007 | Demo Student 07 | 86.00 | A
+S015 | Demo Student 15 | 81.67 | A
+S024 | Demo Student 24 | 80.00 | A
+S023 | Demo Student 23 | 78.00 | B
+S006 | Demo Student 06 | 76.67 | B
+S014 | Demo Student 14 | 70.67 | B
+S022 | Demo Student 22 | 64.33 | C
+S004 | Demo Student 04 | 64.00 | C
+S005 | Demo Student 05 | 61.00 | C
+S013 | Demo Student 13 | 60.00 | C
+S021 | Demo Student 21 | 56.00 | D
+S003 | Demo Student 03 | 54.00 | D
+S012 | Demo Student 12 | 54.00 | D
+S019 | Demo Student 19 | 52.00 | D
+S011 | Demo Student 11 | 50.33 | D
+S002 | Demo Student 02 | 46.33 | E
+S020 | Demo Student 20 | 46.00 | E
+S018 | Demo Student 18 | 44.33 | E
+S010 | Demo Student 10 | 42.67 | E
+S001 | Demo Student 01 | 39.67 | F
+S009 | Demo Student 09 | 38.33 | F

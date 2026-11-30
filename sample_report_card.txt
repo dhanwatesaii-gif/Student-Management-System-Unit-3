@@ -1,0 +1,13 @@
+STUDENT ACADEMIC REPORT
+============================================
+Roll: S001   Name: Demo Student 01
+Department: CS   Semester: 1
+Level: undergraduate
+Subjects:
+  1. Mathematics: 52.00/100
+  2. Python: 35.00/100
+  3. Statistics: 32.00/100
+Average: 39.67
+Grade: F
+Status: Needs support
+Attendance: 72.50%
